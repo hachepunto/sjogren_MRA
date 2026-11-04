@@ -18,8 +18,8 @@ authors:
     affiliation: "Instituto Nacional de Medicina Genómica (INMEGEN), Mexico City, Mexico"
     email: "hatovar@inmegen.gob.mx"
     orcid: "https://orcid.org/0000-0002-8360-6133"
-version: 2.0.0
-date-released: "2026-10-24"
+version: 2.0.1
+date-released: "2026-11-04"
 url: "https://github.com/hachepunto/sjogren_MRA"
 repository-code: "https://github.com/hachepunto/sjogren_MRA"
 abstract: >-

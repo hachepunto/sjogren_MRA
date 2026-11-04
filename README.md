@@ -41,7 +41,7 @@ All four cohorts are used as the preprocessed, submitter-normalized data deposit
 ## Quick start
 
 ```bash
-git clone --branch v2.0.0 https://github.com/hachepunto/sjogren_MRA.git   # version used for the article
+git clone --branch v2.0.1 https://github.com/hachepunto/sjogren_MRA.git   # version used for the article
 cd sjogren_MRA
 # R 4.6 environment with the packages of envs/install_r_packages.R (see Setup)
 snakemake --cores 8
