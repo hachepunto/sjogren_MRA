@@ -1,6 +1,6 @@
 # Master Regulator Analysis of Primary Sjögren's Syndrome
 
-Code for the article *Master Regulator Analysis Reveals a Reproducible Interferon-Centered Regulatory Architecture in Primary Sjögren's Syndrome* (Perez-Calixto, Hernández-Lemus and Tovar; Frontiers in Immunology, under review).
+Code for the article *Master regulator analysis reveals a reproducible interferon-centered regulatory architecture in primary Sjögren's syndrome* (Pérez-Calixto, Hernández-Lemus and Tovar; *Front. Immunol.* 2026;17:1931221; doi:[10.3389/fimmu.2026.1931221](https://doi.org/10.3389/fimmu.2026.1931221)).
 
 The pipeline infers a transcriptional regulatory network in each of two independent whole-blood cohorts of primary Sjögren's syndrome (pSS), estimates transcription factor (TF) activity with VIPER, and integrates both cohorts over the regulators and genes measured in both. It then characterizes the consensus regulators functionally, validates the replicated expression signature in two further cohorts, and tests the robustness of the consensus to network inference, interactome source and cell composition. The whole analysis is a [Snakemake](https://snakemake.readthedocs.io) workflow that goes from the public GEO files to every figure and table of the article.
 
@@ -208,7 +208,7 @@ snakemake -n                                                                    
 
 ## Citation
 
-Perez-Calixto D, Hernández-Lemus E, Tovar H. *Master Regulator Analysis Reveals a Reproducible Interferon-Centered Regulatory Architecture in Primary Sjögren's Syndrome.* Frontiers in Immunology (under review).
+Pérez-Calixto D, Hernández-Lemus E, Tovar H. Master regulator analysis reveals a reproducible interferon-centered regulatory architecture in primary Sjögren's syndrome. *Front. Immunol.* 2026;17:1931221. doi:[10.3389/fimmu.2026.1931221](https://doi.org/10.3389/fimmu.2026.1931221)
 
 To cite this code, use the metadata in [`CITATION.cff`](CITATION.cff) (GitHub's "Cite this repository" button) or the Zenodo DOI of the release.
 

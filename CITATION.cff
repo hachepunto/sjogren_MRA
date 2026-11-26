@@ -3,7 +3,7 @@ message: "If you use this software, please cite it as below."
 title: "sjogren_MRA: Master Regulator Analysis of primary Sjögren's syndrome"
 type: software
 authors:
-  - family-names: "Perez-Calixto"
+  - family-names: "Pérez-Calixto"
     given-names: "Daniel"
     affiliation: "Instituto Nacional de Medicina Genómica (INMEGEN), Mexico City, Mexico"
     email: "dperez@inmegen.gob.mx"
@@ -40,9 +40,9 @@ keywords:
 license: GPL-3.0-only
 preferred-citation:
   type: article
-  title: "Master Regulator Analysis Reveals a Reproducible Interferon-Centered Regulatory Architecture in Primary Sjögren's Syndrome"
+  title: "Master regulator analysis reveals a reproducible interferon-centered regulatory architecture in primary Sjögren's syndrome"
   authors:
-    - family-names: "Perez-Calixto"
+    - family-names: "Pérez-Calixto"
       given-names: "Daniel"
       orcid: "https://orcid.org/0009-0004-3988-1260"
     - family-names: "Hernández-Lemus"
@@ -52,4 +52,9 @@ preferred-citation:
       given-names: "Hugo"
       orcid: "https://orcid.org/0000-0002-8360-6133"
   journal: "Frontiers in Immunology"
-  status: submitted
+  volume: 17
+  start: "1931221"
+  year: 2026
+  month: 11
+  doi: "10.3389/fimmu.2026.1931221"
+  url: "https://doi.org/10.3389/fimmu.2026.1931221"
